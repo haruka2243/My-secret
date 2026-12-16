@@ -88,7 +88,6 @@ const standardFiveStar = fiveStar.filter(
 const fourStar = characters.filter(c => c[2] === 4);
 
 // 所属地域。必要に応じてキャラクターを追加してね。
-// ここに記載されていないキャラクターは「その他」になるよ。
 const characterRegions = {
     "瑝瓏": {
         "名庭": ["鎖瞑"],
